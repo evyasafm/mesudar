@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>מסודר — קבלות לרו״ח בסוף החודש</title>
+  <meta name="description" content="שולחים קבלה בוואטסאפ. הרו״ח מקבל אקסל ותיקייה בסוף החודש. לעצמאים בישראל שכבר מוציאים חשבוניות." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --paper: #f3eadc;
+      --ink: #1a1612;
+      --muted: #5c5348;
+      --green: #1e4d38;
+      --green-2: #16382a;
+      --line: #d9cdb8;
+      --card: #fffaf2;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      font-family: Heebo, system-ui, sans-serif;
+      background: var(--paper);
+      color: var(--ink);
+      line-height: 1.55;
+    }
+    .wrap { max-width: 920px; margin: 0 auto; padding: 28px 20px 80px; }
+    header {
+      display: flex; justify-content: space-between; align-items: center;
+      margin-bottom: 56px;
+    }
+    .logo {
+      font-weight: 800; letter-spacing: -0.03em; font-size: 22px;
+    }
+    .logo span { color: var(--green); }
+    .price-pill {
+      background: var(--green); color: #f6f1e6; font-weight: 700;
+      font-size: 14px; padding: 8px 14px; border-radius: 999px;
+    }
+    h1 {
+      font-size: clamp(34px, 7vw, 64px);
+      line-height: 1.08; letter-spacing: -0.04em;
+      margin: 0 0 18px; font-weight: 800;
+    }
+    .lede { font-size: 20px; color: var(--muted); max-width: 34em; margin: 0 0 32px; }
+    .cta-row { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 56px; }
+    a.btn, button.btn {
+      appearance: none; border: 0; cursor: pointer; text-decoration: none;
+      background: var(--green); color: #f6f1e6; font-weight: 700;
+      padding: 14px 22px; border-radius: 12px; font-size: 16px; font-family: inherit;
+    }
+    a.btn:hover, button.btn:hover { background: var(--green-2); }
+    a.ghost {
+      color: var(--ink); font-weight: 600; padding: 14px 8px; text-decoration: none;
+    }
+    .sheet {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 8px 0 4px;
+      box-shadow: 0 18px 40px rgba(28, 22, 16, 0.08);
+    }
+    .sheet h2 {
+      font-size: 13px; font-weight: 700; color: var(--muted);
+      margin: 12px 18px 8px; letter-spacing: 0.04em;
+    }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    th, td { text-align: right; padding: 10px 18px; border-top: 1px solid var(--line); }
+    th { font-weight: 600; color: var(--muted); font-size: 12px; }
+    td.num { font-variant-numeric: tabular-nums; }
+    .ok { color: var(--green); font-weight: 700; font-size: 12px; }
+    section { margin: 72px 0; }
+    h3 { font-size: 28px; margin: 0 0 22px; letter-spacing: -0.03em; }
+    .steps { display: grid; gap: 14px; }
+    @media (min-width: 720px) { .steps { grid-template-columns: 1fr 1fr 1fr; } }
+    .step {
+      background: var(--card); border: 1px solid var(--line);
+      border-radius: 16px; padding: 20px;
+    }
+    .n {
+      width: 28px; height: 28px; border-radius: 50%;
+      background: var(--green); color: #fff; display: grid; place-items: center;
+      font-weight: 800; font-size: 13px; margin-bottom: 12px;
+    }
+    .step p { margin: 8px 0 0; color: var(--muted); }
+    .split { display: grid; gap: 14px; }
+    @media (min-width: 720px) { .split { grid-template-columns: 1fr 1fr; } }
+    .box { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 22px; }
+    .box ul { margin: 8px 0 0; padding: 0 18px 0 0; color: var(--muted); }
+    form {
+      background: var(--card); border: 1px solid var(--line);
+      border-radius: 18px; padding: 24px;
+    }
+    label { display: block; font-weight: 600; font-size: 14px; margin: 14px 0 6px; }
+    input, select {
+      width: 100%; padding: 12px 12px; border-radius: 10px;
+      border: 1px solid var(--line); background: #fff; font-family: inherit; font-size: 16px;
+    }
+    .note { color: var(--muted); font-size: 13px; margin-top: 10px; }
+    footer { color: var(--muted); font-size: 13px; margin-top: 64px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">מסודר<span>.</span></div>
+      <div class="price-pill">₪49 לחודש</div>
+    </header>
+
+    <h1>שולחים קבלה בוואטסאפ.<br>הרו״ח מקבל קובץ בסוף החודש.</h1>
+    <p class="lede">לעצמאי שכבר מוציא חשבוניות במורנינג, ועדיין מפסיד הוצאות בתיק ובוואטסאפ. לא עוד אפליקציית סריקה. תיק חודשי לרואה החשבון.</p>
+    <div class="cta-row">
+      <a class="btn" href="#waitlist">להצטרף לרשימת ההמתנה</a>
+      <a class="ghost" href="#how">איך זה עובד</a>
+    </div>
+
+    <div class="sheet" aria-hidden="true">
+      <h2>תיק אוגוסט · מוכן לרו״ח</h2>
+      <table>
+        <thead>
+          <tr><th>ספק</th><th>תאריך</th><th>סכום</th><th>מע״מ</th><th>קטגוריה</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>סופר פארם</td><td>03.08</td><td class="num">₪86.90</td><td class="num">₪12.71</td><td>ציוד משרד <span class="ok">· תמונה</span></td></tr>
+          <tr><td>פז</td><td>11.08</td><td class="num">₪312.40</td><td class="num">₪45.72</td><td>רכב <span class="ok">· תמונה</span></td></tr>
+          <tr><td>Wolt</td><td>18.08</td><td class="num">₪64.00</td><td class="num">₪9.37</td><td>כיבוד <span class="ok">· תמונה</span></td></tr>
+          <tr><td>בזק</td><td>22.08</td><td class="num">₪149.00</td><td class="num">₪21.80</td><td>תקשורת <span class="ok">· תמונה</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <section id="how">
+      <h3>שלושה צעדים. בלי עוד מערכת.</h3>
+      <div class="steps">
+        <div class="step"><div class="n">1</div><strong>שולחים תמונה</strong><p>וואטסאפ, או שיתוף מהגלריה. בלי לסדר תיקיות.</p></div>
+        <div class="step"><div class="n">2</div><strong>אנחנו מחלצים</strong><p>ספק, תאריך, סכום, מע״מ, קטגוריה. אתם רק מתקנים אם צריך.</p></div>
+        <div class="step"><div class="n">3</div><strong>הרו״ח מקבל תיק</strong><p>באחד לחודש: אקסל + תיקיית תמונות. מוכן להגשה.</p></div>
+      </div>
+    </section>
+
+    <section>
+      <h3>למי זה, ולמי לא</h3>
+      <div class="split">
+        <div class="box">
+          <strong>כן</strong>
+          <ul>
+            <li>עצמאי בישראל שמוציא חשבוניות במקום אחר</li>
+            <li>רו״ח שרוצה תיק לקוח אחד במקום 40 הודעות</li>
+            <li>מי שעדיין שולח קבלות בוואטסאפ ב-2 בבוקר</li>
+          </ul>
+        </div>
+        <div class="box">
+          <strong>לא</strong>
+          <ul>
+            <li>לא מנפיקים חשבוניות, לא מספר הקצאה</li>
+            <li>לא מחליפים את מורנינג / חשבונית ירוקה</li>
+            <li>לא סורק קבלות לעסק גדול עם SAP</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="waitlist">
+      <h3>נפתח עם 20 ראשונים.</h3>
+      <p class="lede" style="margin-bottom:18px">₪49 לחודש. בלי חוזה שנתי. משאירים פרטים, נחזור כשיש מקום.</p>
+      <form action="https://formsubmit.co/evyasafm@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="מסודר — נרשם חדש לרשימת המתנה" />
+        <input type="hidden" name="_captcha" value="false" />
+        <input type="hidden" name="_template" value="table" />
+        <label for="name">שם</label>
+        <input id="name" name="name" required autocomplete="name" />
+        <label for="email">אימייל</label>
+        <input id="email" name="email" type="email" required autocomplete="email" />
+        <label for="role">מי אתם</label>
+        <select id="role" name="role" required>
+          <option value="עצמאי">עצמאי</option>
+          <option value="רו״ח">רו״ח</option>
+          <option value="אחר">אחר</option>
+        </select>
+        <label for="phone">וואטסאפ (לא חובה)</label>
+        <input id="phone" name="whatsapp" type="tel" inputmode="tel" placeholder="050..." />
+        <div style="height:18px"></div>
+        <button class="btn" type="submit">אני בפנים</button>
+        <p class="note">הטופס מגיע למייסד. בלי ספאם, בלי רשימות דיוור.</p>
+      </form>
+    </section>
+
+    <footer>
+      מסודר · ישראל · לא תוכנת חשבוניות.
+    </footer>
+  </div>
+</body>
+</html>
